@@ -1,6 +1,6 @@
 # AutoStock
 
-**AutoStock** es una aplicación embebida de Shopify desarrollada con **React Router**, **TypeScript**, **Prisma** y la **GraphQL Admin API de Shopify** para automatizar la sincronización masiva de inventario y precios por SKU desde archivos CSV o Google Sheets.
+**AutoStock** es una aplicación embebida de Shopify desarrollada con **React Router**, **TypeScript**, **Prisma** y la **GraphQL Admin API de Shopify** para automatizar la sincronización masiva de inventario y precios por SKU desde archivos CSV, TXT o XLSX.
 
 Diseñada para comerciantes de Shopify que gestionan catálogos multicanal o listas de precios de proveedores, AutoStock elimina la edición manual vinculando directamente los registros de tus hojas de cálculo con las variantes de producto y aplicando actualizaciones validadas en lote.
 
